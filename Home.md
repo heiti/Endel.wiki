@@ -1,6 +1,6 @@
 ### Meie grupi liikmed:
-Mihkel Allorg - mihkel.allorg@gmail.com, 53445631
-Eliise Talvaru
+Mihkel Allorg - mihkel.allorg@gmail.com, 53445631  
+Eliise Talvaru  
 Heiti Tobi
 
 ### Funktsionaalsused
