@@ -7,6 +7,8 @@ Mõlemas rollis:
 1. Toodete otsimine  
 2. Kasutajainfo muutmine  
 3. Müügis olevate toodete vaatamine  
+4. Tehingute vaatamine
+5. Tehingute välja printimine
 
 Tooted(Müüja rollis):   
 1. Toodete lisamine  
@@ -16,5 +18,7 @@ Tooted(Müüja rollis):
 Tooted(Ostja rollis):   
 1. Toodete lisamine ostukorvi  
 2. Tootele/müüjale tagasiside andmine  
-3.  
+3. Ostukorvi lisamine
+4. Ostukorvi redigeerimine
+5. Ostukorvi välja printime
 
