@@ -1,0 +1,6 @@
+1. Tehnoloogiad ja kodeerimiskeeled
+Veebirakenduse loomiseks kasutatavad keeled on XHTML(koos CSS'iga) ning Java. Testkeskkonna paigaldame Google App Engine'isse. 
+
+
+2.Meeskonna ning rolli kirjeldus
+Meie meeskonnas üritame jaotada kõik võrdselt, et andmebaasidega tegelevad pigem Mihkel ja Heiti, välimusega Eliise. Suurem osa omavahelisest suhtlusest toimub Skypei teel, kuid toimuvad ka iganädalased kokkusaamised, kus arutatakse tehtud ja tegemata osa korralikult läbi. Motivatsiooni on kõigil kuhjaga ning üritame ülesandeid ennetähtaegselt valmis saada, et jääks piisavalt aega testimiseks ning vajadusel ka täiendamiseks. 
