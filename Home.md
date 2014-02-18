@@ -17,14 +17,14 @@ Heiti Tobi
 
 ***
 
-[Rakenduse paigaldamise juhend]()
-
-***
-
-
 [Prototüüp](https://pidoco.com/rabbit/api/prototypes/109239/pages/page0001.xhtml?mode=sketched&api_key=ZkTr5VP6e7fejULBmCb8c3H12ktKzW2zYNY53Ph9)
 
 ***
 
 Testkeskkond: [http://endelviljad.appspot.com](http://endelviljad.appspot.com)
 
+***
+
+[Rakenduse paigaldamise juhend]()
+
+***
