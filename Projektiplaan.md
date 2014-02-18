@@ -1,4 +1,4 @@
-1. Tehnoloogiad ja kodeerimiskeeled 
+1. Tehnoloogiad ja kodeerimiskeeled  
 Veebirakenduse loomiseks kasutatavad keeled on XHTML(koos CSS'iga) ning Java. Testkeskkonna paigaldame Google App Engine'isse. 
 
 
