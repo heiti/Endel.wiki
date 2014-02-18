@@ -1,5 +1,5 @@
 Kui pole sisse loginud:   
-1.* Registreerumislehelt kirja saatmine  
+1.**Registreerumislehelt kirja saatmine**  
 2. Sisse logida kasutajatunnuse ja parooliga  
 3. Sisse logida Google kasutajaga
 
@@ -13,13 +13,13 @@ Mõlemas rollis:
 Tooted(Müüja rollis):   
 1. Toodete lisamine  
 2. Enda toodete muutmine/kustutamine     
-3.* Tootele pildi lisamine 
+3.**Tootele pildi lisamine** 
 4. Teiste müüjate profiili vaatamine  
 
 Tooted(Ostja rollis):   
 1. Toodete lisamine ostukorvi  
-2.* Tootele/müüjale tagasiside andmine  
+2.**Tootele/müüjale tagasiside andmine**
 3. Ostukorvi lisamine  
 4. Ostukorvi redigeerimine  
-5.* Ostukorvi välja printime  
+5.**Ostukorvi välja printime**  
 
