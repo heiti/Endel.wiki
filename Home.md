@@ -28,9 +28,3 @@ Heiti Tobi
 
 Testkeskkond: [http://endelviljad.appspot.com](http://endelviljad.appspot.com)
 
-***
-
-[Jõudlustestid]()
-
-***
-[Kliendikihi optimeerimine]()
