@@ -13,25 +13,14 @@ Heiti Tobi
 
 ***
 
+[Projektiplaan](https://github.com/heiti/Endel/wiki/Projektiplaan)
+
+***
+
 [Rakenduse paigaldamise juhend]()
 
 ***
 
-
-[Ühilduvus standarditega]()
-
-
-***
-
-
-[Testimise juhend]()
-
-
-***
-
-[Projektiplaan](https://github.com/heiti/Endel/wiki/Projektiplaan)
-
-***
 
 [Prototüüp](https://pidoco.com/rabbit/api/prototypes/109239/pages/page0001.xhtml?mode=sketched&api_key=ZkTr5VP6e7fejULBmCb8c3H12ktKzW2zYNY53Ph9)
 
