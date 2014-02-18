@@ -23,3 +23,4 @@ Tooted(Ostja rollis):
 4. Ostukorvi redigeerimine  
 5.**Ostukorvi välja printime***  
 
+PS! Tumedas kirjas funktsionaalsused on lisaks juhendis nõutule.
