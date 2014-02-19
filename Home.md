@@ -20,7 +20,6 @@ Etapp 3
 [Projektiplaan](https://github.com/heiti/Endel/wiki/Projektiplaan)
 
 ***
-***
 
 [Funktsionaalsused](https://github.com/heiti/Endel/wiki/Funktsionaalsused)
 
