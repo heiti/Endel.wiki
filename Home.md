@@ -16,7 +16,7 @@ Testkeskkond: [http://endelviljad.appspot.com](http://endelviljad.appspot.com)
 
 [Projektiplaan](https://github.com/heiti/Endel/wiki/Projektiplaan)
 
-[Taskide jaotus](https://github.com/heiti/Endel/issues?direction=asc&sort=created&state=open)
+[Ülesannete jaotus](https://github.com/heiti/Endel/issues?direction=asc&sort=created&state=open)
 
 [Funktsionaalsused](https://github.com/heiti/Endel/wiki/Funktsionaalsused)
 
