@@ -8,6 +8,8 @@ Testkeskkonna paigaldame Google App Engine'isse ja kasutame MySQL põhinevat and
 
 Meie meeskonnas üritame jaotada kõik võrdselt, kuid juba on välja kujunenud, et andmebaasidega tegelevad pigem Mihkel ja Heiti, välimusega Eliise. Suurem osa omavahelisest suhtlusest toimub Skypei teel, kuid toimuvad ka iganädalased kokkusaamised, kus arutatakse tehtud ja tegemata osa korralikult läbi. Motivatsiooni on kõigil kuhjaga ning üritame ülesandeid ennetähtaegselt valmis saada, et jääks piisavalt aega testimiseks ning vajadusel ka täiendamiseks. 
 
+[Taskide jaotus](https://github.com/heiti/Endel/issues?direction=asc&sort=created&state=open)
+
 
 **3. Arendusmetoodika**  
 
