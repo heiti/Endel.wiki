@@ -15,6 +15,7 @@ Heiti Tobi
 Testkeskkond: [http://endelviljad.appspot.com](http://endelviljad.appspot.com)
 
 ***
+
 2. Etapp  
 [Projektiplaan](https://github.com/heiti/Endel/wiki/Projektiplaan)
 
