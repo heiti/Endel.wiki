@@ -12,14 +12,9 @@ Etapp 1
 ***
 
 Etapp 2  
-Testkeskkond: [http://endelviljad.appspot.com](http://endelviljad.appspot.com)
+Testkeskkond: [http://endelviljad.appspot.com](http://endelviljad.appspot.com)  
 
-***
-
-Etapp 3  
 [Projektiplaan](https://github.com/heiti/Endel/wiki/Projektiplaan)
-
-***
 
 [Funktsionaalsused](https://github.com/heiti/Endel/wiki/Funktsionaalsused)
 
