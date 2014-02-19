@@ -15,3 +15,7 @@ Meie meeskonnas üritame jaotada kõik võrdselt, kuid juba on välja kujunenud,
 
 Üritame jälgida scrum metoodika ideid ning kasutame GitHub'i "Issues" lehte ülesannete täpseks haldamiseks.
 Implementeeritavad funktsionaalsused jaotame sprintide(etapid) vahel ära ja määrame vastutavad isikud kasutades Label'eid.
+
+
+
+
