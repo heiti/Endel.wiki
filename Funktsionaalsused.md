@@ -12,7 +12,7 @@ Mõlemas rollis:
 Tooted(Müüja rollis):   
 1. Toodete lisamine  
 2. Enda toodete muutmine/kustutamine     
-3.**Tootele pildi lisamine***  
+3.  **Tootele pildi lisamine***  
 4. Teiste müüjate profiili vaatamine  
 
 Tooted(Ostja rollis):   
