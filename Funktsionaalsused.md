@@ -17,8 +17,8 @@ Tooted(Müüja rollis):
 
 Tooted(Ostja rollis):   
 1. **Toodete lisamine ostukorvi***  
-2.**Tootele hinde andmine***  
-3.**Müüjale tagasiside andmine***    
+2. **Tootele hinde andmine***  
+3. **Müüjale tagasiside andmine***    
 4. **Ostukorvi redigeerimine***  
 5.**Ostukorvi välja printimine***    
 
