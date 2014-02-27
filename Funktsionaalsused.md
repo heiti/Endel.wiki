@@ -9,7 +9,7 @@ Mõlemas rollis:
 2. Kasutaja andmete muutmine  
 3. Müügis olevate toodete vaatamine  
 4. Tehingute vaatamine  
-5. Tehingute välja printimine  
+5. **Tehingute välja printimine**
 
 Tooted(Müüja rollis):   
 1. Toodete lisamine  
