@@ -1,5 +1,5 @@
 Kui pole sisse loginud:   
-1.**Registreerumislehelt kirja saatmine*** 
+1.**Registreerumislehelt kirja saatmine***   
 3. Sisse logida Google kasutajaga  
 
 Mõlemas rollis:  
