@@ -1,6 +1,6 @@
 Kui pole sisse loginud:   
 1.**Registreerumislehelt kirja saatmine***   
-3. Sisse logida Google kasutajaga  
+2. Sisse logida Google kasutajaga  
 
 Mõlemas rollis:  
 1. Toodete otsimine  
