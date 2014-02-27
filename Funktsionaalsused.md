@@ -16,10 +16,10 @@ Tooted(Müüja rollis):
 4. Teiste müüjate profiili vaatamine  
 
 Tooted(Ostja rollis):   
-1. **Toodete lisamine ostukorvi***
-2.**Tootele hinde andmine***
-3.**Müüjale tagasiside andmine***  
-4. **Ostukorvi redigeerimine***
-5.**Ostukorvi välja printimine***  
+1. **Toodete lisamine ostukorvi***  
+2.**Tootele hinde andmine***  
+3.**Müüjale tagasiside andmine***    
+4. **Ostukorvi redigeerimine***  
+5.**Ostukorvi välja printimine***    
 
 PS! Tumedas kirjas funktsionaalsused on lisaks juhendis nõutule.
