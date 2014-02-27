@@ -20,6 +20,6 @@ Tooted(Ostja rollis):
 2. **Tootele hinde andmine***  
 3. **Müüjale tagasiside andmine***    
 4. **Ostukorvi redigeerimine***  
-5.**Ostukorvi välja printimine***    
+5. **Ostukorvi välja printimine***    
 
 PS! Tumedas kirjas funktsionaalsused on lisaks juhendis nõutule.
