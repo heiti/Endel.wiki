@@ -12,7 +12,7 @@ Etapp 1
 ***
 
 Etapp 2  
-Testkeskkond: [http://endelviljad.appspot.com](http://endelviljad.appspot.com)  
+Testkeskkond: [http://endel.mt.ut.ee](http://endel.mt.ut.ee)  
 
 [Projektiplaan](https://github.com/heiti/Endel/wiki/Projektiplaan)
 
