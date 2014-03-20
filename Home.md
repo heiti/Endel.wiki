@@ -23,8 +23,10 @@ Testkeskkond: [http://endel.mt.ut.ee](http://endel.mt.ut.ee)
 ***
 
 Etapp 3  
-* [http://endel.mt.ut.ee/register](http://endel.mt.ut.ee/register) - Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele - Registreerimise lehel kontrollitakse kõikide väljade täitmist ja tühja välja korral märgitakse see vastavalt punase äärega.
-* [http://endel.mt.ut.ee/addproduct](http://endel.mt.ut.ee/addproduct) - 1.1 - Andmete salvestamine andmebaasi
-* [http://endel.mt.ut.ee/products](http://endel.mt.ut.ee/products) - 
+* 3. etapi tag: [https://github.com/heiti/Endel/tree/etapp_3] (https://github.com/heiti/Endel/tree/etapp_3)
+* [http://endel.mt.ut.ee/addproduct](http://endel.mt.ut.ee/addproduct) - 1.1 Andmete salvestamine andmebaasi - Uue toote lisamine andmebaasi
+* [http://endel.mt.ut.ee/products](http://endel.mt.ut.ee/products) - 1.2 Andmete küsimine andmebaasist - Otsing toodete andmebaasist toote nime alusel ning JOIN lausega liidetakse juurde antud toote lisaja nimi(müüja id-ga).
+* [http://endel.mt.ut.ee/register](http://endel.mt.ut.ee/register) - 1.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele - Registreerimise lehel kontrollitakse kõikide väljade täitmist ja tühja välja korral märgitakse see vastavalt punase äärega.
+
 
 ***
