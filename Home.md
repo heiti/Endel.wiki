@@ -23,7 +23,7 @@ Testkeskkond: [http://endel.mt.ut.ee](http://endel.mt.ut.ee)
 ***
 
 Etapp 3  
-
+* Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele - Registreerimise lehel kontrollitakse kõikide väljade täitmist ja tühja välja korral märgitakse see vastavalt punase äärega.
 
 
 ***
