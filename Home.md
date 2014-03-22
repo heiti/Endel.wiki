@@ -30,3 +30,7 @@ Etapp 3
 
 
 ***
+
+Etapp 4
+*3.2 - Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati)
+*4.1 - Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) - Ainult meldinutele on kättesaadavad kõik lehe osad, mis on seotud toodetega (nende lisamine, vaatamine, ostmine, hindamine jne).
