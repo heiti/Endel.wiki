@@ -1,24 +1,24 @@
 ## Endel Viljad
 
 Mihkel Allorg - mihkel.allorg@gmail.com, 53445631  
-Eliise Talvaru  
-Heiti Tobi  
+Eliise Talvaru - eliisetalvaru@gmail.com
+Heiti Tobi - heiti.tobi@gmail.com
 
 ***
 
 Etapp 1  
-[Prototüüp](https://pidoco.com/rabbit/api/prototypes/109239/pages/page0001.xhtml?mode=sketched&api_key=ZkTr5VP6e7fejULBmCb8c3H12ktKzW2zYNY53Ph9)
+* [Prototüüp](https://pidoco.com/rabbit/api/prototypes/109239/pages/page0001.xhtml?mode=sketched&api_key=ZkTr5VP6e7fejULBmCb8c3H12ktKzW2zYNY53Ph9)
 
 ***
 
 Etapp 2  
-Testkeskkond: [http://endel.mt.ut.ee](http://endel.mt.ut.ee)  
+* Testkeskkond: [http://endel.mt.ut.ee](http://endel.mt.ut.ee)  
 
-[Projektiplaan](https://github.com/heiti/Endel/wiki/Projektiplaan)
+* [Projektiplaan](https://github.com/heiti/Endel/wiki/Projektiplaan)
 
-[Ülesannete jaotus](https://github.com/heiti/Endel/issues?direction=asc&sort=created&state=open)
+* [Ülesannete jaotus](https://github.com/heiti/Endel/issues?direction=asc&sort=created&state=open)
 
-[Funktsionaalsused](https://github.com/heiti/Endel/wiki/Funktsionaalsused)
+* [Funktsionaalsused](https://github.com/heiti/Endel/wiki/Funktsionaalsused)
 
 ***
 
