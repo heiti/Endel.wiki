@@ -32,5 +32,5 @@ Etapp 3
 ***
 
 Etapp 4  
-2.3 Ilma internetiühenduseta toimivad järgmised funktsioonid:  
+**2.3 Ilma internetiühenduseta toimivad järgmised funktsioonid:**  
        a) JS-iga lehel [Registreerimine](http://endel.mt.ut.ee/register) vormi väljade kontroll
