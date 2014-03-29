@@ -32,4 +32,5 @@ Etapp 3
 ***
 
 Etapp 4 
-
+*Ilma internetiühenduseta toimivad järgised funktsioonid:  
+1. JS-iga lehel [Registreerimine](http://endel.mt.ut.ee/register) vormi väljade kontroll
