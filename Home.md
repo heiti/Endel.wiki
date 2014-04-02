@@ -34,4 +34,5 @@ Etapp 3
 Etapp 4  
    
 **2.3 Ilma internetiühenduseta toimivad järgmised funktsioonid:**  
-* JS-iga lehel [Registreerimine](http://endel.mt.ut.ee/register) vormi väljade kontroll
+* JS-iga lehel [Registreerimine](http://endel.mt.ut.ee/register) vormi väljade kontroll.  
+* Caches talletatakse ka lehed: [Avaleht](http://endel.mt.ut.ee), [Meist](http:endel.mt.ut.ee/about), [Registreeri](http://endel.mt.ut.ee/register).  
