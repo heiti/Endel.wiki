@@ -3,9 +3,9 @@ Kui pole sisse loginud:
 2. Sisse logida Google kasutajaga  
 
 Mõlemas rollis:  
-1. Toodete otsimine  
+1. Toodete otsimine - tehtud  
 2. Kasutaja andmete muutmine  
-3. Müügis olevate toodete vaatamine  
+3. Müügis olevate toodete vaatamine - tehtud 
 4. Tehingute vaatamine  
 5.  **Tehingute välja printimine***
 
