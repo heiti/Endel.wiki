@@ -38,7 +38,7 @@ Etapp 4
 * [http://endel.mt.ut.ee/](http://endel.mt.ut.ee/) - 2.5 Põhifunktsionaalsus töötab ka javascriptita
 * [http://endel.mt.ut.ee/products](http://endel.mt.ut.ee/products) - 3.2 Meldimise järel näidatakse lehte, millele kasutaja soovis minna
 * [http://endel.mt.ut.ee/products](http://endel.mt.ut.ee/products) - 4.1 Autoriseerimine. 
-* [Funktsionaalsused](https://github.com/heiti/Endel/wiki/Funktsionaalsused) - 5.7 - Funktsionaalsusest realiseeritud järgmine 20%.  
+* [Funktsionaalsused](https://github.com/heiti/Endel/wiki/Funktsionaalsused) - 5.7 - Funktsionaalsusest realiseeritud 20%.  
 
 **2.3 Ilma internetiühenduseta toimivad järgmised funktsioonid:**  
 * JS-iga lehel [Registreerimine](http://endel.mt.ut.ee/register) vormi väljade kontroll.  
