@@ -26,7 +26,7 @@ Etapp 3
 * 3. etapi tag: [https://github.com/heiti/Endel/tree/etapp_3] (https://github.com/heiti/Endel/tree/etapp_3)
 * [http://endel.mt.ut.ee/addproduct](http://endel.mt.ut.ee/addproduct) - 1.1 Andmete salvestamine andmebaasi - Uue toote lisamine andmebaasi
 * [http://endel.mt.ut.ee/products](http://endel.mt.ut.ee/products) - 1.2 Andmete küsimine andmebaasist - Otsing toodete andmebaasist toote nime alusel ning JOIN lausega liidetakse juurde antud toote lisaja nimi(müüja id-ga).
-* [http://endel.mt.ut.ee/register](http://endel.mt.ut.ee/register) - 1.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele - Registreerimise lehel kontrollitakse kõikide väljade täitmist ja tühja välja korral märgitakse see vastavalt punase äärega.
+* [http://endel.mt.ut.ee/register](http://endel.mt.ut.ee/register) - 1.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele - Registreerimise lehel kontrollitakse kõikide väljade täitmist ja tühja välja korral märgitakse see vastavalt punase äärega.  
 
 
 ***
@@ -38,6 +38,7 @@ Etapp 4
 * [http://endel.mt.ut.ee/](http://endel.mt.ut.ee/) - 2.5 Põhifunktsionaalsus töötab ka javascriptita
 * [http://endel.mt.ut.ee/products](http://endel.mt.ut.ee/products) - 3.2 Meldimise järel näidatakse lehte, millele kasutaja soovis minna
 * [http://endel.mt.ut.ee/products](http://endel.mt.ut.ee/products) - 4.1 Autoriseerimine. 
+* [Funktsionaalsused](https://github.com/heiti/Endel/wiki/Funktsionaalsused) - 5.7 - Funktsionaalsusest realiseeritud järgmine 20%.  
 
 **2.3 Ilma internetiühenduseta toimivad järgmised funktsioonid:**  
 * JS-iga lehel [Registreerimine](http://endel.mt.ut.ee/register) vormi väljade kontroll.  
