@@ -5,12 +5,12 @@ Kui pole sisse loginud:
 Mõlemas rollis:  
 1. Toodete otsimine - tehtud  
 2. Kasutaja andmete muutmine  
-3. Müügis olevate toodete vaatamine - tehtud 
+3. Müügis olevate toodete vaatamine - tehtud  
 4. Tehingute vaatamine  
 5.  **Tehingute välja printimine***
 
 Tooted(Müüja rollis):   
-1. Toodete lisamine  - tehtud 
+1. Toodete lisamine  - tehtud  
 2. Enda toodete muutmine/kustutamine     
 3.  **Tootele pildi lisamine***  - tehtud  
 4. Teiste müüjate profiili vaatamine  
