@@ -3,7 +3,7 @@
 ## Enne optimeerimist
 Avalehel oli PageSpeed-i tulemus 69 punkti 100-st.
 
-![PageSpeed-Avaleht alguses](https://github.com/heiti/Endel/blob/master/Optimeerimine_alguses.png)
+![Avaleht alguses](https://raw.githubusercontent.com/heiti/Endel/master/Optimeerimine_alguses.png)
 DESKTOP
 
 69 / 100Suggestions Summary
