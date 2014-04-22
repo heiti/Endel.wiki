@@ -1,5 +1,5 @@
-## Kliendikihi optimeerimine  
 * Optimeerimise vajaduse määramiseks kasutasime [Google PageSpeed](http://developers.google.com/speed/pagespeed/insights/?url=http%3A%2F%2Fendel.mt.ut.ee%2F&tab=desktop).  
+
 ## Enne optimeerimist
 Avalehel oli PageSpeed-i tulemus 69 punkti 100-st.
 
