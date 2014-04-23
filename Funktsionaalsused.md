@@ -1,6 +1,6 @@
 Kui pole sisse loginud:   
 1. **Registreerumislehelt kirja saatmine***  - tehtud   
-2. Sisse logida registreeritud kasutajana
+2. Sisse logida registreeritud kasutajana - tehtud
 
 Mõlemas rollis:  
 1. Toodete otsimine - tehtud  
