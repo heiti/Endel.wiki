@@ -51,6 +51,5 @@ Etapp 5
 * 2.4 [Kliendikihi optimeerimine](https://github.com/heiti/Endel/wiki/Kliendikihi-optimeerimine)
 
 * 1.5 Andmete surumine (st. data push)  
-* 2.1 Autentimine (ID-kaart, facebook, Google Account, Live Id, OpenId, ...)  
 * 2.2 AJAX kasutamine  
 * 3.1 AJAX viited (bookmarks)  
