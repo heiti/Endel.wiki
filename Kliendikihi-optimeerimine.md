@@ -1,7 +1,7 @@
 * Optimeerimise vajaduse määramiseks kasutasime [Google PageSpeed](http://developers.google.com/speed/pagespeed/insights/?url=http%3A%2F%2Fendel.mt.ut.ee%2F&tab=desktop).  
 
 ## Enne optimeerimist
-Avalehel oli PageSpeed-i tulemus 69 punkti 100-st.
+PageSpeed-i tulemus oli 69 punkti 100-st.
 
 ![Avaleht alguses](https://raw.githubusercontent.com/heiti/Endel/master/Optimeerimine_alguses.png)
 
@@ -13,7 +13,5 @@ Avalehel oli PageSpeed-i tulemus 69 punkti 100-st.
 * Minify HTML - eemaldasime HTML dokumentidest üleliigsed read.  
 
 ##Pärast optimeerimist
-* Avalehel oli PageSpeed-i tulemus 91 punkti 100-st.  
-* Meist lehel oli PageSpeed-i tulemus 91 punkti 100-st.  
-* Registreeri lehel oli PageSpeed-i tulemus 91 punkti 100-st.
-* Login lehel oli PageSpeed-i tulemus 91 punkti 100-st.
+* PageSpeed-i tulemus oli 96 punkti 100-st.
+![Avaleht lõpus](https://raw.githubusercontent.com/heiti/Endel/master/Optimeerimine_lopp.png)
