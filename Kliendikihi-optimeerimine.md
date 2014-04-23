@@ -13,5 +13,5 @@ PageSpeed-i tulemus oli 69 punkti 100-st.
 * Minify HTML - eemaldasime HTML dokumentidest üleliigsed read.  
 
 ##Pärast optimeerimist
-* PageSpeed-i tulemus oli 96 punkti 100-st.  
+* PageSpeed-i tulemus oli 97 punkti 100-st.  
 ![Avaleht lõpus](https://raw.githubusercontent.com/heiti/Endel/master/Optimeerimine_lopp.png)
