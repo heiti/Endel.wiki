@@ -49,6 +49,6 @@ Etapp 4
 Etapp 5
 * 5. etapi tag: [https://github.com/heiti/Endel/tree/etapp_5] (https://github.com/heiti/Endel/tree/etapp_5)  
 * 2.4 [Kliendikihi optimeerimine](https://github.com/heiti/Endel/wiki/Kliendikihi-optimeerimine)  
-* 1.5 [Andmete surumine (st. data push)](https://endel.mt.ut.ee/product?id=5) Toote oksjonile panuse lisamisel kuvab automaatselt tulemuse.   
-* 2.2 [AJAX kasutamine](https://endel.mt.ut.ee/sendmsg)  Määratud e-mailile kirja saatmin jquery valideerimise ja AJAXi abil.  
+* 1.5 [Andmete surumine (st. data push)](endel.mt.ut.ee/product?id=5) Toote oksjonile panuse lisamisel kuvab automaatselt tulemuse.   
+* 2.2 [AJAX kasutamine](endel.mt.ut.ee/sendmsg)  Määratud e-mailile kirja saatmin jquery valideerimise ja AJAXi abil.  
 
