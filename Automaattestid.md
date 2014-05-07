@@ -1,7 +1,9 @@
 Automaattestide loomiseks kasutasime Seleniumi IDE 2.5.0 versiooni koos FireFox'iga.
 Erinevate testide tegemine toimus suures osas kasutades Salvesta funktsiooni IDE's ja mõningad korrektuurid tuli viia sisse ka käsitsi.  
+Testid asuvad kaustas Test.
 
-Ära said kaetud järgmised funktsionaalsused:  
+Ära said kaetud järgmised funktsionaalsused:
+  
 1. Autentimine- kasutajale suunatud sisu esitamine  
 2. Autoriseerimine- olemasoleva kasutajaga sisse logimine  
 3. Registreerimine- registreerimislehelt kirja saatmine
