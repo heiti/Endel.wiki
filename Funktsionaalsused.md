@@ -4,7 +4,7 @@ Kui pole sisse loginud:
 
 Mõlemas rollis:  
 1. Toodete otsimine - tehtud  
-2. Kasutaja andmete muutmine  
+2. Kasutaja andmete muutmine - tehtud   
 3. Müügis olevate toodete vaatamine - tehtud  
 4. Tehingute vaatamine - tehtud    
   
