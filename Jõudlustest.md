@@ -1,3 +1,6 @@
+[Tulemuste puu](https://github.com/heiti/Endel/blob/master/J%C3%B5udlus/Kokkuv%C3%B5te.jpg)
+[JMeter jõudlustest](https://github.com/heiti/Endel/blob/master/J%C3%B5udlus/Endeltest.jmx)
+
 Pikema mõtlemiseta otsustasime koostada jõudlustestid selliselt, et need käsitleksid ka rohkemat, kui ainult rakenduses ringiliikumist. Meie jõudlustestid käsitlevad ka toote ostmist, ning tuleb märkida, et pärast mõningaid muudatusi ning korrektuure olid tulemused päris positiivsed. 
 
 Testimiseks lisasime ühe näidistoote ning panime piisavalt suure koguse, et saaks teste jooksutada oma paartuhat korda. Kõik toimib nagu õlitatult. Ühtegi probleemi ei tekkinud, kõik kasutajad said oma ostud sooritatud.
