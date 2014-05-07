@@ -55,3 +55,10 @@ Etapp 5
 * 1.5 [Andmete surumine (st. data push)](http://endel.mt.ut.ee/product?id=5) Toote oksjonile panuse lisamisel kuvab automaatselt tulemuse.   
 * 2.2 [AJAX kasutamine](http://endel.mt.ut.ee/sendmsg)  Määratud e-mailile kirja saatmine jquery valideerimise ja AJAXi abil.  
 
+
+***  
+
+Etapp 6
+* 5. etapi tag: [https://github.com/heiti/Endel/tree/etapp_5] (https://github.com/heiti/Endel/tree/etapp_6)   
+* 3.1 - [AJAXi viited](http://endel.mt.ut.ee/profile) - Kasutaja profiili vaatamisel saab tabide vahel normaalselt (edasi-tagasi nuppudega) navigeerida  
+* 5.2 [Jõudlustestid](link) -   
