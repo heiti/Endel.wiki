@@ -11,15 +11,16 @@ Mõlemas rollis:
 
 Tooted(Müüja rollis):   
 1. Toodete lisamine  - tehtud  
-2. Enda toodete muutmine/kustutamine     
-3.  **Tootele pildi lisamine***  - tehtud  
-4. Teiste müüjate profiili vaatamine  
+2. Enda müükide/ostude kustutamine - tehtud
+3. **Uue müügi/oksjoni lisamine tootele*** - tehtud       
+4.  **Tootele pildi lisamine***  - tehtud  
+5. Teiste müüjate profiili vaatamine  
 
 Tooted(Ostja rollis):   
-1. **Toodete lisamine ostukorvi***  
+1. **Toote ostmine***  - tehtud  
 2. **Tootele hinde andmine***  
 3. **Müüjale tagasiside andmine***    
-4. **Ostukorvi redigeerimine***  
-5. **Ostukorvi välja printimine***    
+4. **Oksjonil pakkumise lisamine*** - tehtud   
+  
 
 PS! Tumedas kirjas funktsionaalsused on lisaks juhendis nõutule.
