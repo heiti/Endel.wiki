@@ -14,8 +14,8 @@ Etapp 1
 Etapp 2  
 * Testkeskkond: [http://endel.mt.ut.ee](http://endel.mt.ut.ee)  
 **Testkasutaja andmed:**  
-Kasutajanimi: test@test.ee  
-Parool: testendel  
+__Kasutajanimi:__ test@test.ee  
+__Parool:__ testendel  
 
 * [Projektiplaan](https://github.com/heiti/Endel/wiki/Projektiplaan)
 
