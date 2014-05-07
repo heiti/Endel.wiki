@@ -59,7 +59,7 @@ Etapp 5
 ***  
 
 Etapp 6
-* 5. etapi tag: [https://github.com/heiti/Endel/tree/etapp_6] (https://github.com/heiti/Endel/tree/etapp_6)   
+* 6. etapi tag: [https://github.com/heiti/Endel/tree/etapp_6] (https://github.com/heiti/Endel/tree/etapp_6)   
 * 3.1 - [AJAXi viited](http://endel.mt.ut.ee/profile) - Kasutaja profiili vaatamisel saab tabide vahel normaalselt (edasi-tagasi nuppudega) navigeerida  
 * 5.1 [Automaattestid](https://github.com/heiti/Endel/wiki/Automaattestid)
 * 5.2 [Jõudlustestid](https://github.com/heiti/Endel/wiki/Jõudlustest)    
