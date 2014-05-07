@@ -11,7 +11,7 @@ Mõlemas rollis:
 
 Tooted(Müüja rollis):   
 1. Toodete lisamine  - tehtud  
-2. Enda müükide/ostude kustutamine - tehtud
+2. Enda müükide/ostude kustutamine - tehtud  
 3. **Uue müügi/oksjoni lisamine tootele*** - tehtud       
 4.  **Tootele pildi lisamine***  - tehtud  
 5. Teiste müüjate profiili vaatamine  
