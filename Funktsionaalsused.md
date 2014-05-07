@@ -6,7 +6,7 @@ Mõlemas rollis:
 1. Toodete otsimine - tehtud  
 2. Kasutaja andmete muutmine  
 3. Müügis olevate toodete vaatamine - tehtud  
-4. Tehingute vaatamine - tehtud
+4. Tehingute vaatamine - tehtud  
 5.  **Tehingute välja printimine***
 
 Tooted(Müüja rollis):   
