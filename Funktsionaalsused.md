@@ -13,11 +13,11 @@ Tooted(Müüja rollis):
 2. Enda müükide/ostude kustutamine - tehtud  
 3. **Uue müügi/oksjoni lisamine tootele*** - tehtud       
 4.  **Tootele pildi lisamine***  - tehtud  
-5. Teiste müüjate profiili vaatamine  
+5. Teiste müüjate profiili vaatamine  -  tehtud   
 
 Tooted(Ostja rollis):   
 1. **Toote ostmine***  - tehtud  
-2. **Tootele hinde andmine***  
+2. **Tootele hinde andmine***  - tehtud   
 3. **Müüjale tagasiside andmine***    
 4. **Oksjonil pakkumise lisamine*** - tehtud   
   
