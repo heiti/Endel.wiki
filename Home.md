@@ -64,3 +64,15 @@ Etapp 6
 * 5.1 [Automaattestid](https://github.com/heiti/Endel/wiki/Automaattestid)
 * 5.2 [Jõudlustestid](https://github.com/heiti/Endel/wiki/Jõudlustest)    
 * 5.7 [Funktsionaalsused](https://github.com/heiti/Endel/wiki/Funktsionaalsused) -  Funktsionaalsusest realiseeritud 80%  
+
+
+***  
+
+Etapp 7
+* 7. etapi tag: [https://github.com/heiti/Endel/tree/etapp_7] (https://github.com/heiti/Endel/tree/etapp_7)  
+* 5.7 [Funktsionaalsused](https://github.com/heiti/Endel/wiki/Funktsionaalsused) -  Funktsionaalsusest realiseeritud 14/15    
+* Veebilehitsejate tugi   
+* Aknasuuruste tugi   
+* Veebilehitseja edasi-tagasi nuppude tugi   
+* POST, GET, PUT, HEAD jt. käskude korrektne kasutamine   
+* URI-de korrektne kasutamine   
