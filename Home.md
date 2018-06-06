@@ -1,9 +1,5 @@
 ## Endel Viljad
 
-Mihkel Allorg - mihkel.allorg@gmail.com, 53445631  
-Eliise Talvaru - eliisetalvaru@gmail.com  
-Heiti Tobi - heiti.tobi@gmail.com 
-
 ***
 
 Etapp 1  
